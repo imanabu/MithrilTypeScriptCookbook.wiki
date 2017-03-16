@@ -26,6 +26,10 @@ I am mostly an application domain developer, and have not much time getting deep
 
 * [[What to Type into Mithril.Component&lt;?,?&gt;]]
 * [[Is There a Fully Functional App Example?]]
+
+## Mithril 1.x in General
+
+* [[How Do I Set Input Focus to an Element?]]
 * [[How Do I Interact with the Underlying DOM Element?]]
 
 ## XHR
