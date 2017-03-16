@@ -6,7 +6,9 @@ When my callback from m("button", { onclick: processClick }, "Just do it") is ca
 
 This is not a problem with Mithril. It is a very common JavaScript specific issue.
 
-If you are from C, C#, Java world, you will run into this issue. This is JavaScript specific and the meaning of "this" is quite a bit different. From most JavaScript people, this is considered a "novice" error. Do not feel bad because I make this mistake all the time myself as I need to switch between all these languages. 
+If you are from C, C#, Java world, you will likely run into this issue. This use of "this" is JavaScript specific and [[the meaning of "this" is quite a bit different|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this]] and even changes depending how a function is called, almost looking like it is completely inexplicable. 
+
+By seasoned JavaScript developers, "this" is considered a "novice" error. Do not feel bad because I make this mistake all the time myself as I need to switch between all these languages. 
 
 Rather than giving you a lengthy discussion on the closure and the meaning of "this", here is a quick solution.
 
