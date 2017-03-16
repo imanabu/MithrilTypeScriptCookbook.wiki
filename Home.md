@@ -2,7 +2,7 @@
 Manabu Tokunaga
 WinguMD, Inc.
 
-This Wiki provides some Cookbook type solutions for using Mithril 1.0 with TypeScript.
+This Wiki provides some quick Cookbook type solutions for using Mithril 1.0 with Typescript.These will be good starting-point examples or Gists to build upon.
 
 This is a Work in Progress material so for now, it is not perfect and never will be as everything evolves. I am adding new stuff as I go. Feel free to add more stuff into this or ask questions or report issues in the Issues page of this GitHub.
 
