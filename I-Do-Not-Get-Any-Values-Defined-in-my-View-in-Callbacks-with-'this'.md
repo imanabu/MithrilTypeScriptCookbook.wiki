@@ -4,6 +4,8 @@ When my callback from m("button", { onclick: processClick }, "Just do it") is ca
 
 ## Solution
 
+This is not a problem with Mithril. It is a very common JavaScript specific issue.
+
 If you are from C, C#, Java world, you will run into this issue. This is JavaScript specific and the meaning of "this" is quite a bit different. From most JavaScript people, this is considered a "novice" error. Do not feel bad because I make this mistake all the time myself as I need to switch between all these languages. 
 
 Rather than giving you a lengthy discussion on the closure and the meaning of "this", here is a quick solution.
