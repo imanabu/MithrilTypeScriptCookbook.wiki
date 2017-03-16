@@ -25,6 +25,7 @@ I am mostly an application domain developer, and have not much time getting deep
 ## Typescript with Mithril
 
 * [[What to Type into Mithril.Component&lt;?,?&gt;]]
+* [[Is There a Fully Functional App Example?]]
 
 ## XHR
 
