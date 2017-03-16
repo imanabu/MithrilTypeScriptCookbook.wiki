@@ -19,6 +19,7 @@ I am mostly an application domain developer, and have not much time getting deep
 * [[Alias Mithril with m or Some Other Symbol]]
 * [[I Do Not Get Any Values Defined in my View in Callbacks with 'this']]
 * [[Can't Find Classes in Another File but Under the same Namespace]]
+* [[Essential tsconfig.json]]
 
 ## Typescript with Mithril
 
