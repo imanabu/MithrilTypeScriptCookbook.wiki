@@ -23,11 +23,14 @@ I am mostly an application domain developer, and have not much time getting deep
 
 * [[What to Type into Mithril.Component&lt;?,?&gt;]]
 
-
-
 ## XHR
 
 * [[Read Header and Body After Get or Post]]
+
+## Personal and Side Notes
+
+* [[Why Server-Side is Important Too]]
+
 
 
 
