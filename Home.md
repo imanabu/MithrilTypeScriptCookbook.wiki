@@ -30,7 +30,6 @@ I am mostly an application domain developer, and have not much time getting deep
 ## Mithril 1.x in General
 
 * [[How Do I Set Input Focus to an Element?]]
-* [[How Do I Interact with the Underlying DOM Element?]]
 
 ## XHR
 
