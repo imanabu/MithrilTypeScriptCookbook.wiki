@@ -11,6 +11,7 @@ This is a Work in Progress material. I am adding new stuff as I go. Feel free to
 ## TypeScript in General
 
 * [[Get Around the Lack of Named Parameters in TypeScript]]
+* [[Alias Mithril with m or Some Other Symbol]]
 
 ## XHR
 
