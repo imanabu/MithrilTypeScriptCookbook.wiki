@@ -1,0 +1,30 @@
+## Problem
+
+When my callback from m("button", { onclick: processClick }, "Just do it") is called, any class property values that I defined isn't there.
+
+## Solution
+
+If you are from C, C#, Java world, you will run into this issue. This is JavaScript specific and the meaning of "this" is quite a bit different. From most JavaScript people, this is considered a "novice" error. Do not feel bad because I make this mistake all the time myself as I need to switch between all these languages. 
+
+Rather than giving you a lengthy discussion on the closure and the meaning of "this", here is a quick solution.
+
+* Include much of what you need in the object that is assigned to your vnode.state, then bind that to the callback. If you do so, then your processClick() will have the this value which points to vnode.state and you can carry on.
+
+    m("button", { onclick: processClick.bind(vnode.state) }, "Just do it");
+
+Or,
+
+* Capture your view object's "this" as "self" then pass that to the callback like this;
+
+    private myData = "my data";
+
+    view(vnode: Mithril.Vnode) {  
+
+        const self = this;
+
+        return m("button", { onclick: processClick.bind(self) }, "Just do it");
+    }
+
+In this case  myData in your component is availalbe as this.myData in your callback.
+
+
