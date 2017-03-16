@@ -22,7 +22,13 @@ Likewise, if you are passing some set of values in m(component, attributes) you 
 
 You can supply {} or any in these parameters;
 
-    class MyCompo implements Mithril.Component&lt;{}, {} &gt;
+    class MyCompo implements Mithril.Component<{}, {}> {...
+
+or
+
+    class MyCompo implements Mithril.Component<any, any> {...
+
+
 
 
 
