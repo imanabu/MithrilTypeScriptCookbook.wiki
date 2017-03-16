@@ -28,7 +28,7 @@ Once that's done, you can do things like;
 
     class TestCompo implements m.Component<{},{}> {
        s: Stream.Stream<string>; // Stream.Stream fully qualifed
-       t: s<string>; // Use the alias as defined above.
+       t: sm<string>; // Use the alias as defined above.
        view(vnode: m.Vnode<{}, {}>) {
            this.s = Stream<string>();
            this.t = Stream("Hello");
