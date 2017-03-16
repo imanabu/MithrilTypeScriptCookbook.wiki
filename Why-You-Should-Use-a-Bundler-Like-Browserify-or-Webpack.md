@@ -25,12 +25,15 @@ In your source, whenever you need to use Mithril, you will need to import the Mi
 Once that's done, you can do things like;
 
     class TestCompo implements m.Component<{},{}> {
-        view(vnode: m.Vnode<{}, {}>) {
-
+       s: s<string>
+       t: Stream.Stream<string>;
+       view(vnode: m.Vnode<{}, {}>) {
+           this.s = Stream<string>();
+           this.t = Stream("Hello");
         }
     }
 
-Note that in this example Mithril is imported as "m", but you an import that as any symbol you like.
+Note that in this example Mithril is imported as "m", but you can import that as any symbol you would like.
 
 
 
