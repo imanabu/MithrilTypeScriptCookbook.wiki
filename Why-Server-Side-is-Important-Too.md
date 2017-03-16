@@ -21,5 +21,5 @@ configuration page may be used only a fraction of the percentage of the entire l
 
 So why not segment your app so that your main part is an SPA with much less amount of JavaScript and when the user wants to change their user profile or whatever once in a blue moon, just load and start another mini SPA just for that purpose or for that matter, even delegate that to a few Submit web pages.
 
-With a very light-weight framework like Mithril, you could just create a bunch of those mini SPAs, they will load fast, launch fast and. 
+With a very light-weight framework like Mithril, you could just create a bunch of those mini SPAs, they will load fast, launch fast and can quickly change contexts.
 
