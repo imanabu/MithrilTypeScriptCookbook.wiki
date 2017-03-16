@@ -15,7 +15,7 @@ This is a Work in Progress material. I am adding new stuff as I go. Feel free to
 
 ## Typescript with Mithril
 
-* [[What to Type into Mithril.Component<?,?>]]
+* [[What to Type into Mithril.Component&lt;?,?&gt;]]
 
 
 
