@@ -5,7 +5,7 @@ no interest in require() or nodejs.
 
 ## Solution
 
-The time has come to all of us that the require() is now a norm, and whether you are dealing with node.js or in &lt;script&gt; style JavaScript. You will sooner or later have to deal with require().
+The time has come to all of us that the require() is now a norm; whether or not you are dealing with node.js or in &lt;script&gt; style JavaScript, you will sooner or later have to deal with the require() style.
 
 There has been require.js, but there are many other solutions like [[Browserify|http://browserify.org/]], System.js, Webpack and many others. I am starting to use Browsrify as it appears to be the simplest way to work this in a few command lines.
 
@@ -31,9 +31,6 @@ Once that's done, you can do things like;
     }
 
 Note that in this example Mithril is imported as "m", but you an import that as any symbol you like.
-
-
-   
 
 
 
