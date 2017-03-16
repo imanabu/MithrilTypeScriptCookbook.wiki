@@ -8,10 +8,16 @@ This is a Work in Progress material. I am adding new stuff as I go. Feel free to
 
 * [[Compile with the Type (index.d.ts) Information for Mithril 1.0]]
 
-## TypeScript in General
+## Typescript in General
 
 * [[Get Around the Lack of Named Parameters in TypeScript]]
 * [[Alias Mithril with m or Some Other Symbol]]
+
+## Typescript with Mithril
+
+* [[What to Type into Mithril.Component<?,?>]]
+
+
 
 ## XHR
 
