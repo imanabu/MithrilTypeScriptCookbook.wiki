@@ -1,8 +1,10 @@
-# Welcome to the Mithril 1.0 TypeScript Cookbook wiki!
+# Mithril 1.0 TypeScript Cookbook
+Manabu Tokunaga
+WinguMD, Inc.
 
 This Wiki provides some Cookbook type solutions for using Mithril 1.0 with TypeScript.
 
-This is a Work in Progress material. I am adding new stuff as I go. Feel free to add more stuff into this.
+This is a Work in Progress material so for now, it is not perfect and never will be as everything evolves. I am adding new stuff as I go. Feel free to add more stuff into this or ask questions or report issues in the Issues page of this GitHub.
 
 ## Tooling
 
