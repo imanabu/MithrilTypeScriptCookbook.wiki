@@ -10,7 +10,7 @@ Except for oninit, the LifeCycle hooks has a reference to the actual dom element
 
 ### Soltuon 2: Work with the autofocus Attribute (HTML5)
 
-autofocus is a JavaScript element property (not Mithril's own). It is tutorialized [[here|https://www.w3schools.com/jsref/prop_text_autofocus.asp]] and described [[here|https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input]
+autofocus is a JavaScript element property (not Mithril's own). It is tutorialized [[here|https://www.w3schools.com/jsref/prop_text_autofocus.asp]] and described [[here|https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input]]
 
     m('input[type=text]', {
         autofocus: someConditionIsTrue()
