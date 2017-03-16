@@ -9,6 +9,7 @@ This is a Work in Progress material so for now, it is not perfect and never will
 ## Tooling
 
 * [[Compile with the Type (index.d.ts) Information for Mithril 1.0]]
+* [[Why You Should Use a Bundler Like Browserify or Webpack]]
 
 ## Typescript in General
 
