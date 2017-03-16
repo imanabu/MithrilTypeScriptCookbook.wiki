@@ -26,6 +26,7 @@ I am mostly an application domain developer, and have not much time getting deep
 
 * [[What to Type into Mithril.Component&lt;?,?&gt;]]
 * [[Is There a Fully Functional App Example?]]
+* [[How Do I Interact with the Underlying DOM Element?]]
 
 ## XHR
 
