@@ -20,6 +20,7 @@ I am mostly an application domain developer, and have not much time getting deep
 * [[I Do Not Get Any Values Defined in my View in Callbacks with 'this']]
 * [[Can't Find Classes in Another File but Under the same Namespace]]
 * [[Essential tsconfig.json]]
+* [[How to Hide .js and .map Files in Visual Studio Code]]
 
 ## Typescript with Mithril
 
