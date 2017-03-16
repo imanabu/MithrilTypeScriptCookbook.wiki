@@ -12,6 +12,7 @@ This is a Work in Progress material. I am adding new stuff as I go. Feel free to
 
 * [[Get Around the Lack of Named Parameters in TypeScript]]
 * [[Alias Mithril with m or Some Other Symbol]]
+* [[I Do Not Get Any Values Defined in my View in Callbacks with 'this']]
 
 ## Typescript with Mithril
 
