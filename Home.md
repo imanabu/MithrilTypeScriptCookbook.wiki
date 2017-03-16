@@ -6,7 +6,11 @@ This is a Work in Progress material. I am adding new stuff as I go. Feel free to
 
 ## Tooling
 
-* Compile with the Type (index.d.ts) Information for Mithril 1.0
+* [[Compile with the Type (index.d.ts) Information for Mithril 1.0]]
+
+## TypeScript in General
+
+* [[Get Around the Lack of Named Parameters in TypeScript]]
 
 ## XHR
 
