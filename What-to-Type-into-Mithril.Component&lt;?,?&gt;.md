@@ -4,7 +4,7 @@ I do not know how to use the template parameters in Mithril Component.
 
 ## Solution
 
-The Mithril Virtual Node (Vnode) has two important properties among other things. One is *state* and another is *attrs*. The *state* attributes. They are there for us to store the element state and also to pass data structures. Read a bit more about the LifeCycle description in Mithril 1.x document.
+The Mithril Virtual Node (Vnode) has two important properties among other things. One is *state* and another is *attrs*. They are there for us to store the element state and also to pass data structures. Read a bit more about the LifeCycle description in Mithril 1.x document.
 
 ### Suggested Use of State
 
