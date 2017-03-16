@@ -24,9 +24,11 @@ In your source, whenever you need to use Mithril, you will need to import the Mi
 
 Once that's done, you can do things like;
 
+    import sm = Stream.Stream;  // aliasing Stream.stream as sm
+
     class TestCompo implements m.Component<{},{}> {
-       s: s<string>
-       t: Stream.Stream<string>;
+       s: Stream.Stream<string>; // Stream.Stream fully qualifed
+       t: s<string>; // Use the alias as defined above.
        view(vnode: m.Vnode<{}, {}>) {
            this.s = Stream<string>();
            this.t = Stream("Hello");
