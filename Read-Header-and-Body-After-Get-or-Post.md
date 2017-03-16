@@ -1,8 +1,8 @@
-## Issue
+## Problem
 
 You want to read the HTTP status after issuing a POST or GET
 
-## Code
+## Solution
 
 The following code will get the HTTP Status code, an item from the HTTP header with "message" as its title, and Json coded Body.
 
