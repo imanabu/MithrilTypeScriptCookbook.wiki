@@ -18,5 +18,11 @@ If you do this, in your view your vnode.state can now Intellisense your own cont
 
 Likewise, if you are passing some set of values in m(component, attributes) you are type the attribute class so that vnode.attrs can properly Intellisense the sturcture of the attributes in your view.
 
+## How About If I Do Not Have Any Attribute or State?
+
+You can supply {} or any in these parameters;
+
+    class MyCompo implements Mithril.Component&lt;{}, {} &gt;
+
 
 
