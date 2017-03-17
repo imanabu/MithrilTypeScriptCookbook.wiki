@@ -6,7 +6,7 @@ This Wiki provides some quick Cookbook type solutions for using Mithril 1.0 with
 
 This is a Work in Progress material so for now, it is not perfect and never will be as everything evolves. I am adding new stuff as I go. Feel free to add more stuff into this or ask questions or report issues in the Issues page of this GitHub.
 
-I am mostly an application domain developer, and have not much time getting deep into each framework or specific methodology. As a result, I often get into a trap due to the lack of deep understanding of what's in front of me. I hope this cookbook will help for those in my situation, and I also ask that if you have a deeper knowledge, you can guide us in the simplest and quickest way to get out of problems.
+I am mostly an application domain developer, and hoping that I do not have to get deeper into frameworks and such. I just want them to work quickly and also reliably. As a result, you will likely see the lack of depth of my understanding in some of the recipes. If you know the best answer, well, this is an Open Source project, so you know you can edit it.
 
 ## Tooling
 
