@@ -9,9 +9,9 @@ You have a code-base written for Mithril 0.x. Now you want to port that to Mithr
 There is a lot of information covered in the [[Migration Page|http://mithril.js.org/change-log.html]].
 Also read [[Mithril Migration Path|https://www.oligot.be/post/mithril-migration-path/]].
 
-### Run the Migrator
+### Run the Codemods Migration Utility
 
-You can at automate about half of the migration issue with [[Mithril Codemods|https://www.npmjs.com/package/mithril-codemods]]. You will still need to deal with the rest by hand.
+You can at least automate about half of the migration issue with [[Mithril Codemods|https://www.npmjs.com/package/mithril-codemods]]. You will still need to deal with the rest by hand.
 
 ### Some Key Gotchas
 
@@ -26,6 +26,3 @@ If you alias stream back into prop like;
     import prop = stream;
 
 You probably do not need to alter a lot of your Typescript code.
-
-
-
