@@ -35,7 +35,6 @@ Once that's done, you can do things like;
         }
     }
 
-Note that in this example Mithril is imported as "m", but you can import that as any symbol you would like.
 
 
 
