@@ -10,7 +10,6 @@ I am mostly an application domain developer, and hoping that I do not have to ge
 
 ## Tooling
 
-* [[Compile with the Type (index.d.ts) Information for Mithril 1.0]]
 * [[Why You Should Use a Bundler Like Browserify or Webpack]]
 
 ## Typescript in General
@@ -24,6 +23,8 @@ I am mostly an application domain developer, and hoping that I do not have to ge
 
 ## Typescript with Mithril
 
+* [[How Do I Port Mithril 0.x to 1.x]]
+* [[Compile with the Type (index.d.ts) Information for Mithril 1.0]]
 * [[What to Type into Mithril.Component&lt;?,?&gt;]]
 * [[Is There a Fully Functional App Example?]]
 
