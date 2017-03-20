@@ -22,6 +22,7 @@ I am mostly an application domain developer, and hoping that I do not have to ge
 * [[Alias Mithril with m or Some Other Symbol]]
 * [[I Do Not Get Any Values Defined in my View in Callbacks with 'this']]
 * [[Can't Find Classes in Another File but Under the same Namespace]]
+* [[The Makings of a Class]]
 
 
 ## Typescript with Mithril
