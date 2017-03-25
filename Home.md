@@ -24,6 +24,7 @@ I am mostly an application domain developer, and hoping that I do not have to ge
 * [[Can't Find Classes in Another File but Under the same Namespace]]
 * [[The Makings of a Class]]
 * [[Using the TypeScript Compiler as a Bundler]]
+* [[Bundling Map Files]]
 
 
 ## Typescript with Mithril
