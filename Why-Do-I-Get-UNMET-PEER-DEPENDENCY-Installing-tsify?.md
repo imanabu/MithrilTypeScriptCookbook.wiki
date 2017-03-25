@@ -10,6 +10,8 @@ You want to use tsify along with browserify, but when you tried to install it yo
 
 You need to install tsify as a local dev dependency, not as global.
 
+The instructions are actually clear as they do omit -g, but, we tend to assume we need to install with a -g. 
+
 ### Wrong
 
     npm install -g tsify
