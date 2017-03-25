@@ -13,11 +13,8 @@ I am mostly an application domain developer, and hoping that I do not have to ge
 * [[Why You Should Use a Bundler Like Browserify or Webpack]]
 * [[Essential tsconfig.json]]
 * [[How to Hide .js and .map Files in Visual Studio Code]]
-* [[Why You Should Use a Bundler Like Browserify or Webpack]]
+* [[Why You Should Use a Bundler Like Browserify or Webpack]] (See also Use TypeScript Compiler as a Bundler Below)
 * [[Why Do I Get UNMET PEER DEPENDENCY Installing tsify?]]
-
-
-
 
 ## Typescript in General
 
@@ -26,6 +23,7 @@ I am mostly an application domain developer, and hoping that I do not have to ge
 * [[I Do Not Get Any Values Defined in my View in Callbacks with 'this']]
 * [[Can't Find Classes in Another File but Under the same Namespace]]
 * [[The Makings of a Class]]
+* [[Using the TypeScript Compiler as a Bundler]]
 
 
 ## Typescript with Mithril
