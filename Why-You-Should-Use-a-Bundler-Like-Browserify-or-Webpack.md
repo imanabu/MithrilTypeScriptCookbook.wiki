@@ -35,6 +35,11 @@ Once that's done, you can do things like;
         }
     }
 
+After you have created several ts files in this manner, you can now use browserify to bundle all the files your ts
+code requires. Browserify then scans all the required files (including mithril and lodash), and bundle it in a single .js file. This is only the file you need to "script src" in your index.html page.
+
+
+
 
 
 
