@@ -8,7 +8,7 @@ I had the best experience with using [[tsify|https://www.npmjs.com/package/tsify
 
 You should refer to the tsify npm page for the official description.
 
-### The Example
+### An Example
 
 * npm install typescript  (You do need the project local typescript)
 * npm install browserify (You also need the project local typescript)
