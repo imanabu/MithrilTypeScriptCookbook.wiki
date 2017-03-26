@@ -18,7 +18,7 @@ You should refer to the tsify npm page for the official description.
 Then you can type in the browserify command with -p [ tsify ] with --debug option. This will add the map *reference*. Maps are still in the project's original place. 
 
 In my example, I have the top level app.ts under ./public/typescripts/app.ts and output that as main.js.
-Do note that you will still have to map all of the .map files from the browser's source mapping feature. In other words, *main.js* in the following example does not contain the maps themselves. Just the references just as exactly without bundling.
+Do note that you will still have to map all of the .map files from the browser's source mapping feature (_this workflow is exactly the same as if you did not use the bundler_.) In other words, *main.js* in the following example does not contain the maps themselves. Just the references just as exactly without bundling.
 
       browserify public/typescripts/app.ts -p [ tsify ] --debug > public/typescripts/main.js
 
